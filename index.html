@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roode - RuPL Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <span>Проводник</span>
+            <span style="font-size: 10px; opacity: 0.7;">ROODE v1.0</span>
+        </div>
+        <ul class="file-list" id="fileList">
+            </ul>
+        <div class="sidebar-actions">
+    <button class="btn" onclick="createNewFile()">+ Новый файл</button>
+    <button class="btn btn-green" onclick="downloadFile()">Скачать .PRSH</button>
+    <button class="btn" onclick="downloadAsTxt()">Скачать .txt</button>
+</div>
+        </div>
+    </aside>
+
+    <main class="main-editor">
+        <div class="tabs">
+            <div class="tab">
+                <span id="currentFileName">script.PRSH</span>
+            </div>
+        </div>
+        
+        <div class="editor-container">
+            <pre><code id="highlightLayer"></code></pre>
+            <textarea id="codeEditor" spellcheck="false" placeholder="Пиши код здесь..."></textarea>
+        </div>
+
+        <div class="status-bar">
+            <span>RuPL (Russian Programming Language)</span>
+            <span id="cursorPos">Ln 1, Col 1</span>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
